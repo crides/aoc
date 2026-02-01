@@ -79,7 +79,7 @@ Submit ← (
   $$ _
   ⍜⊜□(≡⋅"\r\n")×⟜\+⊸=@\n
   ⍜&tlsc(
-    °$"_\r\n_"⊸&ru"\r\n\r\n"on˜&w
+    °$"_\r\n_"⊸&ru"\r\n\r\n"⟜˜&w
     ⍤⋅⊃($"_ _"|≍"200")°$"HTTP/_ _ _"
     ⋕°□₁▽=□"content-length"⊜(∩□¯⌵°$"_: _")¬⊸⦷"\r\n"↘¯4
     ⨬(⋅""|°utf₈⌝compress"gzip"&rb)⊸±
@@ -88,13 +88,12 @@ Submit ← (
 )
 
 Solns ← {{}
-         }
+}
 # ? day part
 CheckSoln ↚ (
   ◡(&p$"checking for day _ part _")
   ◡(°□⬚NaN˜⊡°□⬚[]˜⊡Solns⊓(-1|-@a))
-  ⨬(SoftAssert$"Day _ part _: Expected: _; got: _"◌◠(
-      ◠≍⍣⊙⋕∘⊙(FmtNRun 0 1)
+  ⨬(SoftAssert$"Day _ part _: Expected: _; got: _"⊃(⋅⊙∘|⊃⊙∘≍⍣⊙⋕∘⊙(FmtNRun 0 1)
     )
   | ˜SoftAssert0$"No answer for day _ part _"◌
   )⊸≍NaN
@@ -107,7 +106,7 @@ Exec ↚ ⍣(
       $$ GET /2025/day/_/input HTTP/1.0
       $$ Cookie: session=_
       $$ Host: adventofcode.com_
-      ⍜&tlsc(&rs∞on˜&w) "adventofcode.com:443"
+      ⍜&tlsc(&rs∞⟜˜&w) "adventofcode.com:443"
       ⍤⟜(≍"200"°□⊏1⊜□⊸≠@\s°□⊢⊜□⊸≠@\n°□₂⊜□⊸(¬⦷"\r\n\r\n"))
     ))
 | ⍩(◌FmtNRun 0 0)°Args~Run
