@@ -55,7 +55,7 @@ FmtNRun ← (
     ⨬(|1 0SoftAssert"Error when running"0&p
     | °□⊣⊜□⊸≠@\n⍜⇌↘₁
     )=0
-    ▽⊸(¬⍜⇌\×=@\s)⍥(⍜⇌↘₁↘1)⊸(=@"⊢) # answer is (probably) string, lazily strip quotes
+    ▽⊸(¬⍜⇌\×=@\s)⍥(⍜⇌↘₁↘1▽⊸≠@\s)⊸(=@"⊢)?₁ # answer is (probably) string, lazily strip quotes
   )
 )
 
